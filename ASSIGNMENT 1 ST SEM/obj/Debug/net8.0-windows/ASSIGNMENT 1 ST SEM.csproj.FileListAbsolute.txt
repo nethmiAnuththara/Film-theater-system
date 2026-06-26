@@ -1,0 +1,17 @@
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\bin\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.exe
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\bin\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.deps.json
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\bin\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.runtimeconfig.json
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\bin\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.dll
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\bin\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.pdb
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT_1_ST_SEM.Form1.resources
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.dll
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\refint\ASSIGNMENT 1 ST SEM.dll
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.pdb
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT 1 ST SEM.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ref\ASSIGNMENT 1 ST SEM.dll
+C:\Users\Lenovo\source\repos\ASSIGNMENT 1 ST SEM\ASSIGNMENT 1 ST SEM\obj\Debug\net8.0-windows\ASSIGNMENT_1_ST_SEM.Properties.Resources.resources
